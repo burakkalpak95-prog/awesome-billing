@@ -492,6 +492,8 @@ Once issued, an invoice must be immutable.
 
 - [Factur-X](https://github.com/akretion/factur-x) - 🆓 Python library to support the e-invoicing standard for France and Germany.
 
+- [E-Rechnung QuickCheck & GiroCode Studio](https://github.com/burakkalpak95-prog/e-rechnung-girocode-tools) - 🆓 Zero-dependency MIT browser-local web tools for generating EN 16931 XRechnung 3.0 XML, ZUGFeRD / Factur-X hybrid PDFs, and SEPA EPC069-12 GiroCodes, plus a client-side viewer and pre-checker.
+
 - [Universal Business Language](https://en.wikipedia.org/wiki/Universal_Business_Language) - Most invoicing software can read and write UBL documents (XML) for data transfer.
 
 - [GOBL](https://github.com/invopop/gobl) - 💸 JSON Schema, Open Source Go library, global tax database, with conversion tools, all in one. Invopop sells a managed e-invoicing SaaS implementation on top of the open spec.
